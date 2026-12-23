@@ -2,7 +2,7 @@
 Personal LeetCode Problems Practice
 
 Problem #1 - Leetcode #1: Two Sum (15-20 minutes) <br>
-<tab> Took roughly 8 minutes <br>
+&emsp; Took roughly 8 minutes <br>
 Problem #2 - Leetcode #121: Best Time to Buy and Sell Stock (15-20 minutes) <br>
 <tab> Took roughly 9 minutes (Better version took way longer to figure out) <br>
 Problem #3 - Leetcode #20: Valid Parentheses (20-25 minutes) <br>
