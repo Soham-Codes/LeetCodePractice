@@ -26,5 +26,15 @@ TEST CASES:
 Constraints: Both strings contain lowercase English letters, with lengths between 1 and 50,000.
 """
 
+# Remember the sorted() method for this problem
+
 def isAnagram(s, t):
-    pass
+    first_str  = sorted(list(s))
+    second_str = sorted(list(t))
+    if first_str == second_str:
+        return True
+    return False
+
+str1 = "anagram"
+str2 = "nagaram"
+print (f"The result of '{str1}' and '{str2}' being anagrams is {isAnagram(str1, str2)}")

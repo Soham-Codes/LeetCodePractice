@@ -54,3 +54,21 @@ def maxVowels(s, k):
 string = "abciiidef"
 substr_len = 3
 print(f"The max vowel count in string '{string}' with substring of length {substr_len} is {maxVowels(string, substr_len)}")
+
+"""
+### Improved efficiency example:
+
+def maxVowels(s, k):
+    vowels = {'a', 'e', 'i', 'o', 'u'}
+    max_count = 0
+    substr = s[0:k]
+    current_count = 0
+    for letter in substr:
+        if letter in vowels:
+            current_count = current_count + 1
+    for letter in substr:
+        if letter in vowels:
+            current_count = current_count + 1
+    max_count = max(max_count, current_count)       
+    return max_count
+"""
