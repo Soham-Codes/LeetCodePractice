@@ -39,4 +39,18 @@ Constraints: 1 <= k <= len(s) <= 100,000. The string contains lowercase English 
 """
 
 def maxVowels(s, k):
-    pass
+    vowels = {'a', 'e', 'i', 'o', 'u'}
+    max_count = 0
+    for i in range(0, len(s)):
+        substr = s[i:i+k]
+        if len(substr) == k:
+            current_count = 0
+            for letter in substr:
+                if letter in vowels:
+                    current_count = current_count + 1
+            max_count = max(max_count, current_count)       
+    return max_count
+
+string = "abciiidef"
+substr_len = 3
+print(f"The max vowel count in string '{string}' with substring of length {substr_len} is {maxVowels(string, substr_len)}")
